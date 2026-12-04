@@ -750,6 +750,21 @@
     ]
   },
   {
+    "id": "lyceum",
+    "name": "Lyceum",
+    "baseUrl": "https://api.lyceum.technology/openai/v1",
+    "authType": "bearer",
+    "corsEnabled": false,
+    "category": "other",
+    "fields": [
+      {
+        "key": "apiKey",
+        "label": "API Key",
+        "secret": true
+      }
+    ]
+  },
+  {
     "id": "meta",
     "name": "Meta AI",
     "baseUrl": "https://api.meta.ai/v1",
