@@ -425,6 +425,26 @@
     ]
   },
   {
+    "id": "eevo",
+    "name": "Eevo",
+    "authType": "bearer",
+    "corsEnabled": false,
+    "category": "other",
+    "fields": [
+      {
+        "key": "baseUrl",
+        "label": "Base URL",
+        "placeholder": "https://api.example.com/v1",
+        "secret": false
+      },
+      {
+        "key": "apiKey",
+        "label": "API Key",
+        "secret": true
+      }
+    ]
+  },
+  {
     "id": "empiriolabs",
     "name": "Empirio Labs",
     "baseUrl": "https://api.empiriolabs.ai/v1",
