@@ -380,6 +380,21 @@
     ]
   },
   {
+    "id": "coreweave",
+    "name": "Coreweave",
+    "baseUrl": "https://api.inference.wandb.ai/v1",
+    "authType": "bearer",
+    "corsEnabled": false,
+    "category": "other",
+    "fields": [
+      {
+        "key": "apiKey",
+        "label": "API Key",
+        "secret": true
+      }
+    ]
+  },
+  {
     "id": "cortecs",
     "name": "Cortecs",
     "baseUrl": "https://api.cortecs.ai/v1",
